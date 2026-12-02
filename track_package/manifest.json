@@ -1,0 +1,11 @@
+{
+  "name": "track_package",
+  "description": "Look up a package's tracking status, route and full event history from its Cainiao tracking number. Cainiao covers AliExpress orders and some other shipments. A number Cainiao knows but has no updates for yet returns a note saying so; a number it does not know at all fails with an error.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "tracking_number": {
+      "type": "string",
+      "description": "The Cainiao tracking number to look up."
+    }
+  }
+}
